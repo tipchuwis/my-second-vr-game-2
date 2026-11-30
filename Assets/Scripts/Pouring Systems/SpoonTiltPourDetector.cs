@@ -37,7 +37,6 @@ public class SpoonTiltPourDetector : MonoBehaviour
 
     private void Update()
     {
-        Debug.Log(Vector3.Angle(origin.up, Vector3.up));
         if (origin == null || contentPrefab == null) return;
 
         if (!hasContent)
